@@ -81,13 +81,13 @@ struct MatrixRio* InsertarHojas (struct MatrixRio* G, struct MatrixRio* XY, int 
 
 			            for (unsigned int z = 0; z < v; z++) {
 					        for (unsigned int a = 0; a < XY->vertex; a++) {
-						        if (u[z] = i+1 || XY->adyacen[a] == f) {
+						        if (u[z] == i+1 || XY->adyacen[a] == f) {
 							        b = b+1;
                                     t = 1;					
 				                }
 					        }
 				        }
-				        if (t = 0 && b > 1) {
+				        if (t == 0 && b > 1) {
 					        u[w] = i+1;
 					        w = w+1;
 				        }
@@ -251,3 +251,4 @@ void RecorrerListaRios (struct ListaRios *p) {
         p = p->next;
     }
 }
+
