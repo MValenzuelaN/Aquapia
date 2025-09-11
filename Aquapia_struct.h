@@ -9,18 +9,25 @@
  *
  ******************************************************************/
  
+#ifndef AQUAPIA_STRUCT_H
+#define AQUAPIA_STRUCT_H
+
+
 #include <stdio.h>
 #include <stdlib.h>
 
-struct MatrixRio { //Pais
-	unsigned int vertex; //N Total de Ciudades en el pais
-    int* adyacen; //Arreglo con los Rios
+
+struct MatrixRio { // País
+unsigned int vertex; // N total de ciudades
+int *adyacen; // adyacen[i] = padre de ciudad (i+1) o -1 si raíz
 };
-/*
- *
- */
-struct ListaRios { //Lista de Paises
-	struct MatrixRio Rios; //Informacion del Pais
-	struct MatrixRio Consultas; //Informacion de las consultas
-	struct ListaRios *next; //Puntero al siguiente Pais
+
+
+struct ListaRios { // Lista de países
+struct MatrixRio Rios; // Info del país
+struct MatrixRio Consultas; // AB por país
+struct ListaRios *next; // Sig.
 };
+
+
+#endif /* AQUAPIA_STRUCT_H */
